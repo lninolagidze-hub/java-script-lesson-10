@@ -1,0 +1,55 @@
+
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #0f52ba, #6a0dad);
+        color: white;
+        text-align: center;
+    }
+
+    .container {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 40px 60px;
+        border-radius: 20px;
+        
+    }
+
+    h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 20px;
+        margin-bottom: 30px;
+      
+    }
+
+    .countdown {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .time {
+        background: rgba(255,255,255,0.2);
+        padding: 20px;
+        border-radius: 15px;
+        min-width: 90px;
+    }
+
+    .time span {
+        display: block;
+        font-size: 36px;
+        font-weight: bold;
+    }
+
+    .label {
+        font-size: 14px;
+        margin-top: 5px;
+        
+    }
